@@ -1,7 +1,8 @@
 {
   "name": "@curatedmcp/mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": false,
+  "mcpName": "io.github.oneprofile-dev/curatedmcp-catalog-mcp",
   "description": "MCP server that exposes the CuratedMCP catalog — search risk-classified MCP servers, check verification status, and pull risk/capability details, from inside any MCP client.",
   "bin": {
     "curatedmcp-mcp": "dist/index.js"
