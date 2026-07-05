@@ -1,0 +1,43 @@
+{
+  "name": "@curatedmcp/mcp",
+  "version": "0.1.0",
+  "private": false,
+  "description": "MCP server that exposes the CuratedMCP catalog — search risk-classified MCP servers, check verification status, and pull risk/capability details, from inside any MCP client.",
+  "bin": {
+    "curatedmcp-mcp": "dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/index.ts",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "curatedmcp",
+    "catalog"
+  ],
+  "author": "CuratedMCP",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/oneprofile-dev/curatedmcp-catalog-mcp"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.5.4"
+  }
+}
