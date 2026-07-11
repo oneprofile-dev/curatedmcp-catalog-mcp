@@ -1,0 +1,21 @@
+{
+  "name": "curatedmcp",
+  "displayName": "CuratedMCP — vetted MCP server catalog",
+  "description": "Search a human-reviewed, risk-classified catalog of MCP servers without leaving your agent. Check whether an unfamiliar MCP server is verified before you install it, and pull full risk profiles (capabilities, transport, install command). Includes a skill for auditing the MCP servers already configured on this machine.",
+  "version": "0.2.0",
+  "author": {
+    "name": "CuratedMCP",
+    "email": "hello@curatedmcp.com",
+    "url": "https://curatedmcp.com"
+  },
+  "homepage": "https://curatedmcp.com",
+  "repository": "https://github.com/oneprofile-dev/curatedmcp-catalog-mcp",
+  "license": "MIT",
+  "keywords": ["mcp", "security", "catalog", "audit", "verified-servers"],
+  "mcpServers": {
+    "curatedmcp": {
+      "command": "npx",
+      "args": ["-y", "@curatedmcp/mcp"]
+    }
+  }
+}

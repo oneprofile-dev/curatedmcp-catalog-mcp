@@ -1,0 +1,21 @@
+{
+  "name": "curatedmcp",
+  "owner": {
+    "name": "CuratedMCP",
+    "email": "hello@curatedmcp.com",
+    "url": "https://curatedmcp.com"
+  },
+  "metadata": {
+    "description": "Official CuratedMCP plugin marketplace — vetted, risk-classified MCP servers for AI coding agents.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "curatedmcp",
+      "source": "./",
+      "description": "Search a human-reviewed, risk-classified catalog of MCP servers and check whether an unfamiliar server is verified — without leaving your agent. Includes a skill for auditing the MCP servers already configured on this machine.",
+      "category": "security",
+      "keywords": ["mcp", "security", "catalog", "audit", "verified-servers"]
+    }
+  ]
+}
